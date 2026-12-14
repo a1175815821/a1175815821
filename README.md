@@ -122,13 +122,14 @@ focus:
 
 <!-- AUTO:START:activity -->
 
-- ⬆️ 向 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 推送了新代码 <sub>`2 天前`</sub>
-- ⬆️ 向 [MegaDownloader-Revival-Web](https://github.com/a1175815821/MegaDownloader-Revival-Web) 推送了新代码 <sub>`2 天前`</sub>
-- 🚀 在 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 发布了 [v2.6.8](https://github.com/a1175815821/MegaDownloader-Revival/releases/tag/v2.6.8) <sub>`2 天前`</sub>
-- ⭐ Star 了 [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) <sub>`13 天前`</sub>
-- 🌱 在 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 创建了分支 <sub>`19 天前`</sub>
-- ⭐ Star 了 [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) <sub>`20 天前`</sub>
-- 🔀 更新了 PR [#7](undefined) · [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) <sub>`21 天前`</sub>
+- ⭐ Star 了 [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) <sub>`4 小时前`</sub>
+- ⬆️ 向 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 推送了新代码 <sub>`3 天前`</sub>
+- ⬆️ 向 [MegaDownloader-Revival-Web](https://github.com/a1175815821/MegaDownloader-Revival-Web) 推送了新代码 <sub>`3 天前`</sub>
+- 🚀 在 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 发布了 [v2.6.8](https://github.com/a1175815821/MegaDownloader-Revival/releases/tag/v2.6.8) <sub>`3 天前`</sub>
+- ⭐ Star 了 [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) <sub>`14 天前`</sub>
+- 🌱 在 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 创建了分支 <sub>`20 天前`</sub>
+- ⭐ Star 了 [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) <sub>`21 天前`</sub>
+- 🔀 更新了 PR [#7](undefined) · [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) <sub>`22 天前`</sub>
 
 <!-- AUTO:END:activity -->
 
