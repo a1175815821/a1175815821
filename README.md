@@ -26,7 +26,7 @@
 
 <!-- AUTO:START:badges -->
 
-<img src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-15-blue?style=flat-square&logo=github" alt="公开仓库"> <img src="https://img.shields.io/badge/%E8%8E%B7%E5%BE%97%20Stars-97-yellow?style=flat-square&logo=githubsponsors" alt="获得 Stars"> <img src="https://img.shields.io/badge/Forks-3-orange?style=flat-square&logo=git" alt="Forks"> <img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8%E8%80%85-7-7C3AED?style=flat-square&logo=github" alt="关注者"> <img src="https://img.shields.io/badge/%E5%85%A5%E9%A9%BB%E5%B9%B4%E4%BB%BD-2020-06B6D4?style=flat-square&logo=github" alt="入驻年份">
+<img src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93-15-blue?style=flat-square&logo=github" alt="公开仓库"> <img src="https://img.shields.io/badge/%E8%8E%B7%E5%BE%97%20Stars-98-yellow?style=flat-square&logo=githubsponsors" alt="获得 Stars"> <img src="https://img.shields.io/badge/Forks-3-orange?style=flat-square&logo=git" alt="Forks"> <img src="https://img.shields.io/badge/%E5%85%B3%E6%B3%A8%E8%80%85-7-7C3AED?style=flat-square&logo=github" alt="关注者"> <img src="https://img.shields.io/badge/%E5%85%A5%E9%A9%BB%E5%B9%B4%E4%BB%BD-2020-06B6D4?style=flat-square&logo=github" alt="入驻年份">
 
 <!-- AUTO:END:badges -->
 
@@ -89,7 +89,7 @@ focus:
 
 ⚡ Revived MEGA downloader for Windows: new mega.nz links, multi-threading, resu…
 
-`Visual Basic .NET` · ⭐ 90
+`Visual Basic .NET` · ⭐ 91
 
 ---
 
@@ -107,7 +107,7 @@ focus:
 
 | 仓库 | 说明 | 语言 | Stars |
 |:---|:---|:---:|:---:|
-| [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) | ⚡ Revived MEGA downloader for Windows: new mega.n… | Visual Basic .NET | ⭐ 90 |
+| [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) | ⚡ Revived MEGA downloader for Windows: new mega.n… | Visual Basic .NET | ⭐ 91 |
 | [DG-Lab-2.0-VRChat-OSC](https://github.com/a1175815821/DG-Lab-2.0-VRChat-OSC) | 将 DG-Lab Coyote 电刺激设备接入 VRChat：虚拟形象被触碰，现实同步反馈。Win… | Python | ⭐ 4 |
 | [ChessPilot](https://github.com/a1175815821/ChessPilot) | 在多邻国国际象棋里实时分析局面、画推荐箭头、自动走棋 — LSPosed Hook + Stock… | Kotlin | ⭐ 2 |
 | [geo-helper](https://github.com/a1175815821/geo-helper) | 图寻街景坐标解析 Chrome 扩展：本地 ~400ms 判定国家方位，AI 深度分析自动接力。三… | JavaScript | ⭐ 1 |
@@ -122,12 +122,13 @@ focus:
 
 <!-- AUTO:START:activity -->
 
-- ⬆️ 向 [MegaDownloader-Revival-Web](https://github.com/a1175815821/MegaDownloader-Revival-Web) 推送了新代码 <sub>`3 天前`</sub>
-- ⬆️ 向 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 推送了新代码 <sub>`2 天前`</sub>
-- ⬆️ 向 [DG-Lab-2.0-VRChat-OSC](https://github.com/a1175815821/DG-Lab-2.0-VRChat-OSC) 推送了新代码 <sub>`2 天前`</sub>
-- 💬 在 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 的 [#9](https://github.com/a1175815821/MegaDownloader-Revival/issues/9) 中评论 <sub>`7 天前`</sub>
-- ⭐ Star 了 [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) <sub>`17 天前`</sub>
-- 🚀 在 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 发布了 [v2.6.8](https://github.com/a1175815821/MegaDownloader-Revival/releases/tag/v2.6.8) <sub>`20 天前`</sub>
+- 🔀 开启了 PR [#10](undefined) · [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) <sub>`6 小时前`</sub>
+- ⬆️ 向 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 推送了新代码 <sub>`8 小时前`</sub>
+- ⬆️ 向 [MegaDownloader-Revival-Web](https://github.com/a1175815821/MegaDownloader-Revival-Web) 推送了新代码 <sub>`4 天前`</sub>
+- ⬆️ 向 [DG-Lab-2.0-VRChat-OSC](https://github.com/a1175815821/DG-Lab-2.0-VRChat-OSC) 推送了新代码 <sub>`3 天前`</sub>
+- 💬 在 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 的 [#9](https://github.com/a1175815821/MegaDownloader-Revival/issues/9) 中评论 <sub>`8 天前`</sub>
+- ⭐ Star 了 [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) <sub>`18 天前`</sub>
+- 🚀 在 [MegaDownloader-Revival](https://github.com/a1175815821/MegaDownloader-Revival) 发布了 [v2.6.8](https://github.com/a1175815821/MegaDownloader-Revival/releases/tag/v2.6.8) <sub>`21 天前`</sub>
 
 <!-- AUTO:END:activity -->
 
